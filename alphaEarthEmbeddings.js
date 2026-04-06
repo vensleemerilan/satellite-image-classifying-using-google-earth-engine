@@ -20,7 +20,7 @@ var area_km2 = aoi.area(1).divide(1e6);
 print('AOI Area (km²):', area_km2);
 
 // Training samples (already in EPSG:4326)
-var samples = ee.FeatureCollection("projects/project-tele-mars/assets/roi1");
+var samples = ee.FeatureCollection("path-to-roi-on-your-gee/roi1");
 Map.addLayer(samples, {color: 'yellow'}, 'Training Samples');
 
 var classProperty = 'classe';

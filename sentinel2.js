@@ -6,7 +6,7 @@ var aoi = ee.Geometry.Polygon([
 ], null, false);
 
 // Training samples and classification settings
-var samples = ee.FeatureCollection("projects/project-tele-mars/assets/roi1");
+var samples = ee.FeatureCollection("path-to-roi-on-your-gee/roi1");
 var classProperty = 'classe';
 var palette = ['#024f22', '#d5ff2c', '#3e2409', '#20bcd7'];
 var s2Bands = ['B2', 'B3', 'B4', 'B8', 'B11', 'B12'];
