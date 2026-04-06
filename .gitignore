@@ -1,0 +1,30 @@
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# DATA - Crucial for GIS/Deep Learning
+# We don't upload heavy datasets to GitHub
+data/
+datasets/
+*.tif
+*.tiff
+*.shp
+*.dbf
+*.prj
+*.shx
+*.zarr/
+*.npy
+*.pth
+*.weights
+
+
+# System files
+.DS_Store
+Thumbs.db
